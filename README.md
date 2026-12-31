@@ -92,6 +92,3 @@ The variants listed in Table S1 of the original study (7 of these samples) were 
 - ACMG/AMP classification is preliminary.
 - ClinVar was checked using the 28 December 2026 release.
 
-## Acknowledgement
-
-AI tools (ChatGPT and Claude) were used for help with commands, checks and report writing.
